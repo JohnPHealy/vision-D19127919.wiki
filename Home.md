@@ -13,3 +13,8 @@ After that, various puzzles could include;
 - Platforming challenges in lit areas (Easy-Hard)
 - Navigating dark areas before finding the totem, or areas with no totem at all (Medium-Hard)
 - Breaking a totem, which reveals a secret path in the previous area (Easy-Hard)
+
+This gameplay theme is simple as it doesn't involve any extra code or technical know-how; All I had to do to create the totems was child some black circles to stationary enemies and make sure all the sprites were layered correctly.
+
+After some minor fiascos with some objects getting assigned to the wrong layer (notably the AI patrol points being assigned to the bullet layer, which went about as well as you might imagine) I had a working, playable variant of the tutorial mockup.
+(Image link here)
