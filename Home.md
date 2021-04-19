@@ -17,4 +17,5 @@ After that, various puzzles could include;
 This gameplay theme is simple as it doesn't involve any extra code or technical know-how; All I had to do to create the totems was child some black circles to stationary enemies and make sure all the sprites were layered correctly.
 
 After some minor fiascos with some objects getting assigned to the wrong layer (notably the AI patrol points being assigned to the bullet layer, which went about as well as you might imagine) I had a working, playable variant of the tutorial mockup.
-(Image link here)
+
+In terms of puzzles, the only one that underwent a major change was the final one; using enemies to see platforms in a dark area. I wanted to be sure that you couldn't die to the enemies or shoot them, so I encased the enemies in platforms and made them invincible. The only problem was that people were throwing themselves off the platform trying to kill the "enemies". I changed up the sprite to something different to communicate that you weren't supposed to kill them.
